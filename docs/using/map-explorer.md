@@ -8,8 +8,8 @@ The Map explorer shows one indicator at a time across Ghana's **260 districts** 
 
 | Control | What it does |
 |---|---|
-| **Indicator** | What to map, grouped by theme: land and boundaries, elections, settlements, roads, places and land cover |
-| **Measure** | A total, a density (per km²) or, for land cover, the share of the district's area |
+| **Indicator** | What to map, grouped by theme: land and boundaries, elections, settlements, roads, places, land cover and carbon |
+| **Measure** | A total, a density (per km² or, for carbon, per hectare) or, for land cover, the share of the district's area |
 | **Level** | Districts or regions |
 | **Area** | Zoom into one region and compare only its districts |
 | **Release** | For indicators refreshed every month, the month to show |
@@ -26,8 +26,21 @@ Hover over a district to see its value; select it for its rank, a trend across r
 | Roads | Road length, by class | Overture Maps (OpenStreetMap and others) |
 | Places | Points of interest: health care, education, shopping, food, lodging and more | Overture Maps (Meta, Microsoft, Foursquare and others) |
 | Land cover | Forest, cropland, grassland, built-up and more, as a share of area | Overture Maps, from ESA WorldCover satellite data |
+| Carbon | Carbon stored in vegetation and soils, and its change: above-ground biomass carbon and soil organic carbon (tonnes, tonnes per hectare) | ESA CCI Biomass, NASA GEDI, SoilGrids (ISRIC); forest change from Hansen Global Forest Change and Global Forest Watch |
 
 The Overture figures are refreshed every month and earlier months are kept, so you can follow change over time. Each building, road or place is counted in the district that holds the centre of its outline.
+
+### Carbon and forest carbon
+
+Carbon indicators show both the **stock** held in a district or region and its **change** over time:
+
+- **Above-ground biomass carbon** estimates the carbon in trees and shrubs from ESA CCI Biomass and NASA GEDI, at 100 m and 1 km resolution. The explorer shows it in **tonnes per hectare** and as the district or region **total in tonnes**.
+- **Soil organic carbon** is the stock in the top 30 cm of soil from SoilGrids (ISRIC), also in tonnes per hectare and tonnes.
+- **Change** compares biomass between CCI years, and counts the carbon in areas of forest loss from Hansen Global Forest Change. Global Forest Watch's forest carbon fluxes show the emissions that follow.
+
+Biomass is converted to carbon with a stated carbon fraction, and the soil depth and source year are shown with each figure. Satellites estimate biomass and soil models predict carbon, not measure every tree and soil sample, so treat the figures as estimates: compare districts with their uncertainty in mind, and keep the source and year with any number you publish.
+
+The same values download with the district table and CSV, and open in the GIS workspace with every other indicator. For your own area, the [Earth Engine recipe](../gis/earth-engine.md#recipe-carbon-stock-and-change-for-a-custom-area) totals above-ground and soil carbon and estimates change.
 
 ## Points of interest on the map
 

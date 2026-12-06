@@ -8,6 +8,7 @@ Every dataset keeps the licence of its producer. Its page shows the licence and 
 | National indicators | CC BY 4.0 | World Bank, World Development Indicators; IMF World Economic Outlook |
 | NASA imagery | Public domain | NASA EOSDIS GIBS and the named satellite |
 | Earth Engine datasets | Each dataset's own terms | The dataset's producer, via Google Earth Engine |
+| Carbon | ESA CCI Biomass and ISRIC SoilGrids: CC BY 4.0; NASA GEDI: public domain; Hansen Global Forest Change and Global Forest Watch: as published | ESA Biomass CCI (Santoro & Cartus), NASA GEDI, ISRIC SoilGrids, Hansen Global Forest Change and Global Forest Watch |
 | Community datasets | As given by the contributor | The authors and the original publication |
 
 ## Citing the portal
